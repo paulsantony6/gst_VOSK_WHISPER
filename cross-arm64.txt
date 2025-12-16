@@ -1,0 +1,19 @@
+# Meson cross-compilation file for ARM64 Yocto
+# Source your Yocto SDK first:
+# source /opt/poky/4.0.17/environment-setup-cortexa73-poky-linux
+
+[binaries]
+c = 'aarch64-poky-linux-gcc'
+cpp = 'aarch64-poky-linux-g++'
+ar = 'aarch64-poky-linux-ar'
+strip = 'aarch64-poky-linux-strip'
+pkgconfig = 'pkg-config'
+
+[host_machine]
+system = 'linux'
+cpu_family = 'aarch64'
+cpu = 'cortex-a73'
+endian = 'little'
+
+[properties]
+sys_root = '/opt/poky/4.0.17/sysroots/cortexa73-poky-linux'

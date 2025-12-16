@@ -1,0 +1,44 @@
+# Build options for GStreamer STT plugins
+
+option('comm_backend',
+  type: 'combo',
+  choices: ['tcp', 'mqtt', 'printf'],
+  value: 'tcp',
+  description: 'Communication backend (tcp=TCP JSON server, mqtt=MQTT publish, printf=console output)'
+)
+
+option('vosk_model_path',
+  type: 'string',
+  value: 'models/vosk_model',
+  description: 'Default Vosk model path'
+)
+
+option('whisper_model_path',
+  type: 'string',
+  value: 'models/ggml-model-q8_0.bin',
+  description: 'Default Whisper model path'
+)
+
+option('vosk_dir',
+  type: 'string',
+  value: '',
+  description: 'Path to Vosk library directory (leave empty for system)'
+)
+
+option('whisper_dir',
+  type: 'string',
+  value: '',
+  description: 'Path to whisper.cpp directory'
+)
+
+option('mqtt_broker',
+  type: 'string',
+  value: 'localhost',
+  description: 'Default MQTT broker address'
+)
+
+option('mqtt_port',
+  type: 'integer',
+  value: 1883,
+  description: 'Default MQTT broker port'
+)

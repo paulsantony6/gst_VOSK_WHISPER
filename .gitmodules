@@ -1,0 +1,3 @@
+[submodule "mach/whisper/whisper.cpp"]
+	path = mach/whisper/whisper.cpp
+	url = https://github.com/ggerganov/whisper.cpp.git

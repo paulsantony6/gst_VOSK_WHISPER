@@ -1,0 +1,13 @@
+# Build outputs
+build/
+*.o
+*.so
+*.a
+
+# Whisper / Vosk models
+**/models/**
+**/vosk-model-*/
+
+# Backup / copy files
+*copy*
+*.backup
